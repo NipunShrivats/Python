@@ -1,17 +1,7 @@
-name = "Nipun"
-print((name + "\n") * 10)
+def sumFunc():
+    a=4
+    b=8
+    sum=a+b
+    print(sum)
 
-print(id(name)) 
-
-n = 90
-print(n)
-
-# name = input("Enter your name: ")
-# print("Your Name: ", name)
-
-# Data types
-
-diameter = int(input("Input the value of diameter: "))
-radius = diameter/2
-area = 3.14*(radius**2)
-print("area: ", area)
+sumFunc()
