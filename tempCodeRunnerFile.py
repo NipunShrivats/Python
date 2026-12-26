@@ -1,7 +1,6 @@
+import shutil as sh
+import os
 
-file = open("mast.txt", "r")
-data = file.read()
-print("->", data.upper())
-
-if "live" in data:
-    print("Its present")
+# sh.copy("report.txt", "rep1.txt")
+# os.rename("rep1.txt", "faltu.txt")
+os.remove("faltu.txt")

@@ -111,3 +111,25 @@ print("->", data.upper())
 
 if "live" in data:
     print("Its present")
+
+file1 = open("report.txt", "a")
+# file1.write("\nAll Settings")
+# file1.write("learning python!")
+file.close() 
+
+
+
+with open("report.txt", "r") as f:
+    # print(f.readline())
+    # print(f.read())
+    # print(f.readlines())
+    print(len(f.readlines()))
+
+
+# 
+import shutil as sh
+import os
+
+# sh.copy("report.txt", "rep1.txt")
+# os.rename("rep1.txt", "faltu.txt")
+os.remove("faltu.txt")
