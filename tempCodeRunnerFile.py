@@ -1,7 +1,7 @@
-def sumFunc():
-    a=4
-    b=8
-    sum=a+b
-    print(sum)
 
-sumFunc()
+file = open("mast.txt", "r")
+data = file.read()
+print("->", data.upper())
+
+if "live" in data:
+    print("Its present")

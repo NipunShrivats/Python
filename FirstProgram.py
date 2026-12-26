@@ -1,101 +1,113 @@
-name = "Nipun"
-print((name + "\n") * 10)
+# name = "Nipun"
+# print((name + "\n") * 10)
 
-print(id(name)) 
+# print(id(name)) 
 
-n = 90
-print(n)
+# n = 90
+# print(n)
 
-# name = input("Enter your name: ")
-# print("Your Name: ", name)
+# # name = input("Enter your name: ")
+# # print("Your Name: ", name)
 
-# Data types
+# # Data types
 
-# diameter = int(input("Input the value of diameter: "))
-# radius = diameter/2
-# area = 3.14*(radius**2)
-# print("area: ", area)
+# # diameter = int(input("Input the value of diameter: "))
+# # radius = diameter/2
+# # area = 3.14*(radius**2)
+# # print("area: ", area)
 
-# print(type(radius))
+# # print(type(radius))
 
-sarbh = "Welcome bitch"
-print(sarbh[3:8])
+# sarbh = "Welcome bitch"
+# print(sarbh[3:8])
 
-# --------------
-marks = 90
+# # --------------
+# marks = 90
 
-if (marks>=90):
-    print("Your grade is A")
-
-
-# LISTS
-
-food = ["Chole Bhatore", "Waffle", "Gulab Jamun", "Apple"]
-print(len(food))
-print(food[1]) 
-
-# Tuples - immutable
-
-food = ("Chole Bhatore", "Waffle", "Gulab Jamun", "Apple")
-print(len(food))
-print(food[1]) 
+# if (marks>=90):
+#     print("Your grade is A")
 
 
-# Dictionary - key value
+# # LISTS
 
-dict1 = {
-    "name":"Saumya Singh",
-    "id":"@saumya_singh",
-    "sex":"Female",
-    "age":21,
-}
+# food = ["Chole Bhatore", "Waffle", "Gulab Jamun", "Apple"]
+# print(len(food))
+# print(food[1]) 
 
-print(type(dict1["name"]))
-print(type(dict1["age"]))
+# # Tuples - immutable
 
-dict1["sapna"] = "Nahi hai"
-print(dict1["sapna"])
-print(dict1.keys())
-
-# Sets
-
-# unorderd - indexing will not work
-
-set1 = {
-    "Python", "Java", "C++", "Python"
-}
-
-print(set1)
-
-# -----------------------------
-
-# LOOPS
-
-num = 1
-
-while num<=100:
-    print("Saumya Singh")
-    num+=1
+# food = ("Chole Bhatore", "Waffle", "Gulab Jamun", "Apple")
+# print(len(food))
+# print(food[1]) 
 
 
-foodList = ["Cake", "Pastry", "Momo"]
+# # Dictionary - key value
 
-for item in foodList:
-    print(item)
+# dict1 = {
+#     "name":"Saumya Singh",
+#     "id":"@saumya_singh",
+#     "sex":"Female",
+#     "age":21,
+# }
 
-collegesList = ("ABC", "PWD", "DONE")
+# print(type(dict1["name"]))
+# print(type(dict1["age"]))
 
-for i in range(1,10):
-    print("i:", i)
+# dict1["sapna"] = "Nahi hai"
+# print(dict1["sapna"])
+# print(dict1.keys())
+
+# # Sets
+
+# # unorderd - indexing will not work
+
+# set1 = {
+#     "Python", "Java", "C++", "Python"
+# }
+
+# print(set1)
+
+# # -----------------------------
+
+# # LOOPS
+
+# num = 1
+
+# while num<=100:
+#     print("Saumya Singh")
+#     num+=1
 
 
-# range (start, stop, forward/backward) for decresing order
-# range(10, 0, -1), (1, 10)
+# foodList = ["Cake", "Pastry", "Momo"]
 
-def sumFunc():
-    a=4
-    b=8
-    sum=a+b
-    print(sum)
+# for item in foodList:
+#     print(item)
 
-sumFunc()
+# collegesList = ("ABC", "PWD", "DONE")
+
+# for i in range(1,10):
+#     print("i:", i)
+
+
+# # range (start, stop, forward/backward) for decresing order
+# # range(10, 0, -1), (1, 10)
+
+# def sumFunc():
+#     a=4
+#     b=8
+#     sum=a+b
+#     print(sum)
+
+# sumFunc()
+
+
+# -------------------------------
+
+# File handling
+
+file = open("mast.txt", "r")
+data = file.read()
+print("->", data.upper())
+
+if "live" in data:
+    print("Its present")
